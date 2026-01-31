@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        span{
+            font-size:30px;
+            background-color: navy;
+            color:aliceblue;
+            padding: 10px;
+        }
+        a{
+            display:block;
+            text-decoration: dashed;
+        }
+        .child{
+            background-color:blanchedalmond;
+            width:50%;
+            padding: 10px 20px ;
+            margin-top:10px;
+            visibility:hidden;
+
+        }
+        .container:hover>.child
+        {
+            visibility:visible;
+        }
+    </style>
+    
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <span>Bangalore</span>
+        <div class="child">
+            <a href="">Marathalli</a>
+            <a href="">BTM</a>
+            <a href="">Rajajinagar</a>
+            
+            </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CSS Box Model–Layout Demo</title>
+<style>
+  :root{
+    --bg: #f6f7fb;
+    --ink: #1e293b;
+    --accent: #4f46e5;
+    --pad: 22px;      
+    --gap: 26px;      
+    --radius: 16px;
+    --border: 4px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body{
+    margin:0;
+    min-height:100svh;
+    display:grid;
+    place-items:center;
+    background:var(--bg);
+    font-family:system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    color:var(--ink);
+  }
+
+  /* Canvas that mimics the slide/screen */
+  .stage{
+    width:min(980px, 92vw);
+    aspect-ratio: 16/9;
+    background:white;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(30,41,59,.15);
+    padding: 22px;
+    display:grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 2fr 1fr;
+    gap: var(--gap); /* this gap visually behaves like margins between boxes */
+  }
+
+  .box{
+    background: #fff;
+    border: var(--border) solid var(--ink);
+    border-radius: var(--radius);
+    padding: var(--pad);
+    position: relative;
+    box-shadow: 0 2px 0 rgba(30,41,59,.06) inset;
+  }
+
+  /* Content area preview (to show padding vs content) */
+  .box .content{
+    height: 100%;
+    width: 100%;
+    border-radius: calc(var(--radius) - 6px);
+    outline: 2px dashed rgba(79,70,229,.65); /* content outline */
+    display:grid;
+    place-items:center;
+    text-align:center;
+    font-size: 14px;
+    line-height:1.3;
+  }
+
+  .tag{
+    position:absolute;
+    font-size:12px;
+    padding:2px 8px;
+    border-radius:999px;
+    background: #eef2ff;
+    color: #3730a3;
+    border:1px solid #c7d2fe;
+    pointer-events:none;
+    transform:translateY(-50%);
+    top: -10px;
+    left: 14px;
+    white-space:nowrap;
+  }
+
+  /* Big center box spans rows/cols */
+  .main{ grid-column: 2 / span 1; grid-row: 2 / span 1; }
+  .tl  { grid-column: 1; grid-row: 1; }
+  .tr  { grid-column: 3; grid-row: 1; }
+  .bl  { grid-column: 1; grid-row: 3; }
+  .br  { grid-column: 3; grid-row: 3; }
+
+  /* Make the small boxes similar size */
+  .mini{ min-height: 110px; }
+  .main { min-height: 220px; }
+
+  /* Legend */
+  .legend{
+    position:absolute;
+    inset:auto 12px 12px 12px;
+    display:flex;
+    gap:16px;
+    align-items:center;
+    font-size:13px;
+    opacity:.85;
+  }
+  .dot{ width:10px;height:10px;border-radius:999px;display:inline-block; }
+  .d-content{ outline:2px dashed var(--accent); background:transparent; }
+  .d-padding{ background:#eef2ff; }
+  .d-border{ background:var(--ink); }
+  .d-gap   { background:#e2e8f0; }
+</style>
+</head>
+<body>
+
+  <div class="stage">
+    <!-- top-left -->
+    <div class="box mini tl">
+      
+    </div>
+
+    <!-- top-right -->
+    <div class="box mini tr">
+      
+      
+    </div>
+
+    <!-- big center -->
+    <div class="box main">
+      
+      <div class="content">
+        
+      </div>
+    </div>
+
+    <!-- bottom-left -->
+    <div class="box mini bl">
+      
+      
+    </div>
+
+    <!-- bottom-right -->
+    <div class="box mini br">
+      
+    </div>
+
+    <!-- legend -->
+    <div class="legend" >
+      
+      
+      
+    </div>
+  </div>
+
+</body>
+</html>

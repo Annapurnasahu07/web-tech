@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Vinayaka chavithi</title>
+    <style>
+        .container{
+            height: 300px;
+            width: 300px;
+            margin: 200px auto;
+            box-shadow:0px 0px 20px red;
+            position: relative;
+            overflow: hidden;
+        }
+        img{
+            height: inherit;
+            width: inherit;
+            border-radius: inherit;
+            transition: all 2s linear 1s;
+            box-shadow: inherit;
+            
+        }
+        .container:hover>img{
+            transform: scale(1.5);
+        }
+         .left-door,.right-door{
+            background-color: gold;
+            height: inherit;
+            border: 2px solid black;
+            transition: all 2s linear 1s;
+         }
+         .left-door
+         {
+            width: 50%;
+            top: 0px;
+            position: absolute;
+            
+          
+         }
+         .container:hover>.left-door
+         {
+              transform: translateX(-300px);
+         }
+          .container:hover>.right-door
+         {
+              transform: translateX(300px);
+         }
+          .right-door
+         {
+            width: 50%;
+            top: 0px;
+            right: 0px;
+            position: absolute;
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+            <img src="https://images.news18.com/ibnlive/uploads/2022/01/ganesh.jpg?impolicy=website&width=0&height=0" alt="">
+         <div class="left-door"></div>
+         <div class="right-door"></div>
+        </div>
+</body>
+</html>

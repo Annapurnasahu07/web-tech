@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function student()
+        {
+            console.log("default constructor")
+        }
+        let s2= new student();
+        s2.sid=101;
+        s2.sname="sanju"
+        console.log(s2)
+
+        //parameterised constructor
+        function student(sid,sname)
+        {
+            console.log("parameterised ctt")
+            this.sid=sid
+            this.sname=sname
+
+        }
+        let s1=new student(101,"anu")
+        console.log(s1)
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

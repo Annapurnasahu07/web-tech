@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function main()
+        {
+            console.log(this)
+            console.log("main is executing")
+            return 10
+
+        }
+        let a=main()
+        console.log(a)
+         //function constructor
+        function m1()
+        {
+            console.log(this)
+            console.log("m1 is executing")
+            return this
+
+        }
+         let a1=new m1()
+         console.log(a1)
+
+    </script>
+</head>
+<body>
+    <h1>function constructor</h1>
+</body>
+</html>
